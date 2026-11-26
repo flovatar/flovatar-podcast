@@ -94,7 +94,8 @@ def iso_duration(d):
 
 
 def paras(text):
-    return ''.join(f'<p>{esc(p.strip())}</p>' for p in re.split(r'\n\s*\n|\n', (text or '').strip()) if p.strip())
+    """Blank lines separate paragraphs; single line breaks inside the source text are soft wraps."""
+    return ''.join(f'<p>{esc(" ".join(p.split()))}</p>' for p in re.split(r'\n\s*\n', (text or '').strip()) if p.strip())
 
 
 def web_image(src, out_dir, name, width):
