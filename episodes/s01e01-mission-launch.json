@@ -1,0 +1,32 @@
+{
+  "guid": "4a122ea1-c2ee-43ee-9e2b-b20ad0fdad51",
+  "guid_is_permalink": "false",
+  "title": "Mission Launch",
+  "itunes_title": "Mission Launch",
+  "slug": "mission-launch-gW7GIjO1",
+  "pub_date": "Wed, 17 May 2023 12:34:48 +0000",
+  "author": "info@flovatar.com (Flovatar Team)",
+  "itunes_author": "Flovatar Team",
+  "season": 1,
+  "episode": 1,
+  "episode_type": "full",
+  "explicit": "no",
+  "duration": "00:13:35",
+  "keywords": "flovatar, blockchain, nft, flow, dust",
+  "subtitle": "Join the inhabitants of Planet Flova as they prepare for an intergalactic journey across the Megaverse. 9,999 brave adventurers will leave the comforts of their home planet and travel to a primitive world to bring the power of Dust to a new civilization.  Find out if these scientists, cadets, Droids, and a few hesitant participants have what it takes to traverse across the stars and spread the good fortune of Flova Labs. ",
+  "summary": "Join the inhabitants of Planet Flova as they prepare for an intergalactic journey across the Megaverse. 9,999 brave adventurers will leave the comforts of their home planet and travel to a primitive world to bring the power of Dust to a new civilization.  Find out if these scientists, cadets, Droids, and a few hesitant participants have what it takes to traverse across the stars and spread the good fortune of Flova Labs. ",
+  "description_html": "<p>This podcast is created by Flovatar, a collaborative Web3 project powered by your creativity. </p><p><a href=\"https://flovatar.com\">Flovatar.com</a></p><p>Content warning: For ages 13 and up.</p>\n",
+  "content_html": "<p>This podcast is created by Flovatar, a collaborative Web3 project powered by your creativity. </p><p><a href=\"https://flovatar.com\">Flovatar.com</a></p><p>Content warning: For ages 13 and up.</p>\n",
+  "audio": {
+    "file": "s01e01-mission-launch.mp3",
+    "length": 13054824,
+    "type": "audio/mpeg",
+    "source_url": "https://cdn.simplecast.com/audio/44999028-8a23-4aa3-9a6a-dedf467116b0/episodes/879fd318-fd6b-48ed-b99d-7598b4d7b2ff/audio/a974870b-6871-4a72-92b2-ba7acc612703/default_tc.mp3"
+  },
+  "image": {
+    "file": "s01e01-mission-launch-3000.jpg",
+    "source_url": "https://image.simplecastcdn.com/images/d450e5d6-bc73-4805-a8e0-fe67bd645515/6882bcfa-3ba5-426b-a3d2-0d8c0927e0d5/3000x3000/ep1-1-cover-3000x3000.jpg"
+  },
+  "thumbnail": null,
+  "source_order": 19
+}

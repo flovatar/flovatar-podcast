@@ -1,0 +1,32 @@
+{
+  "guid": "8af35980-b09e-490d-b5c0-bd831544b75b",
+  "guid_is_permalink": "false",
+  "title": "The Flovan who fell to Earth",
+  "itunes_title": "The Flovan who fell to Earth",
+  "slug": "the-flovan-who-fell-to-earth-1K_MMgcM",
+  "pub_date": "Fri, 30 Jun 2023 17:00:00 +0000",
+  "author": "info@flovatar.com (Flovatar Team)",
+  "itunes_author": "Flovatar Team",
+  "season": 1,
+  "episode": 7,
+  "episode_type": "full",
+  "explicit": "no",
+  "duration": "00:22:43",
+  "keywords": "flovatar, web3, nft, flow, dust",
+  "subtitle": "The Flovans are picked up by some peculiar characters and they try to solve the Dust Detector problem. Spuck is alerted to Junbee’s strange behavior. Nick’s actions cause Franklin to question his true motivations.",
+  "summary": "The Flovans are picked up by some peculiar characters and they try to solve the Dust Detector problem. Spuck is alerted to Junbee’s strange behavior. Nick’s actions cause Franklin to question his true motivations.",
+  "description_html": "<p>This podcast is created by Flovatar, a collaborative Web3 project powered by your creativity. </p><p><a href=\"https://flovatar.com\">Flovatar.com</a></p>\n",
+  "content_html": "<p>This podcast is created by Flovatar, a collaborative Web3 project powered by your creativity. </p><p><a href=\"https://flovatar.com\">Flovatar.com</a></p>\n",
+  "audio": {
+    "file": "s01e07-the-flovan-who-fell-to-earth.mp3",
+    "length": 21852747,
+    "type": "audio/mpeg",
+    "source_url": "https://cdn.simplecast.com/audio/44999028-8a23-4aa3-9a6a-dedf467116b0/episodes/5cf2a5ca-577b-4c0f-8dd2-6ea864af4177/audio/e8f09eda-1348-4bf8-8fe7-150e0852f3a6/default_tc.mp3"
+  },
+  "image": {
+    "file": "s01e07-the-flovan-who-fell-to-earth-3000.jpg",
+    "source_url": "https://image.simplecastcdn.com/images/d450e5d6-bc73-4805-a8e0-fe67bd645515/fd45963d-ae3c-449f-8f3c-9d466902e84d/3000x3000/ep7-cover-3000x3000.jpg"
+  },
+  "thumbnail": null,
+  "source_order": 13
+}

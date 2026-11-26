@@ -1,0 +1,32 @@
+{
+  "guid": "6828ea31-9277-4188-affb-7023738d1ab2",
+  "guid_is_permalink": "false",
+  "title": "First Contact",
+  "itunes_title": "First Contact",
+  "slug": "first-contact-5nkTHNe7",
+  "pub_date": "Fri, 2 Jun 2023 17:00:00 +0000",
+  "author": "info@flovatar.com (Flovatar Team)",
+  "itunes_author": "Flovatar Team",
+  "season": 1,
+  "episode": 3,
+  "episode_type": "full",
+  "explicit": "no",
+  "duration": "00:22:02",
+  "keywords": "flovatar, nft, flow, dust",
+  "subtitle": "The trip to Earth gets a smelly start when the Flovans crash land into unknown territory. The travelers meet a mysterious fellow crew member and deal with some unexpected changes.",
+  "summary": "The trip to Earth gets a smelly start when the Flovans crash land into unknown territory. The travelers meet a mysterious fellow crew member and deal with some unexpected changes.",
+  "description_html": "<p>This podcast is created by Flovatar, a collaborative Web3 project powered by your creativity. </p><p><a href=\"https://flovatar.com\">Flovatar.com</a></p>\n",
+  "content_html": "<p>This podcast is created by Flovatar, a collaborative Web3 project powered by your creativity. </p><p><a href=\"https://flovatar.com\">Flovatar.com</a></p>\n",
+  "audio": {
+    "file": "s01e03-first-contact.mp3",
+    "length": 21159896,
+    "type": "audio/mpeg",
+    "source_url": "https://cdn.simplecast.com/audio/44999028-8a23-4aa3-9a6a-dedf467116b0/episodes/fc2e5efc-8da1-443a-9f99-0bf8b9ca4aa9/audio/678d9f3b-d716-4e7a-b9ef-ddd043d21466/default_tc.mp3"
+  },
+  "image": {
+    "file": "s01e03-first-contact-3000.jpg",
+    "source_url": "https://image.simplecastcdn.com/images/d450e5d6-bc73-4805-a8e0-fe67bd645515/1c067ead-0e04-4411-abfd-a127fb41d078/3000x3000/ep3-cover-3000x3000.jpg"
+  },
+  "thumbnail": null,
+  "source_order": 17
+}

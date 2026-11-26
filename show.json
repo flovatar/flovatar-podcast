@@ -1,0 +1,36 @@
+{
+  "title": "Flovatar - A Dust Odyssey",
+  "description": "In a faraway slice of the Megaverse, the inhabitants of Flova are preparing for a mission to a mysterious primitive planet. What they find there, will change the course of their history forever... and maybe yours too.\n\nPut on some headphones and harness the power of your imagination with the illustrated podcast, Flovatar, a Dust Odyssey.",
+  "summary": "In a faraway slice of the Megaverse, the inhabitants of Flova are preparing for a mission to a mysterious primitive planet. What they find there, will change the course of their history forever... and maybe yours too.\n\nPut on some headphones and harness the power of your imagination with the illustrated podcast, Flovatar, a Dust Odyssey.",
+  "copyright": "2024 - Flovatar",
+  "language": "en",
+  "link": "https://story.flovatar.com",
+  "author": "Flovatar Team",
+  "owner": {
+    "name": "Flovatar Team",
+    "email": "info@flovatar.com"
+  },
+  "explicit": "no",
+  "type": "serial",
+  "keywords": "blockchain, dust, flovatar, flow, nft",
+  "categories": [
+    {
+      "text": "Fiction",
+      "sub": "Comedy Fiction"
+    },
+    {
+      "text": "Fiction",
+      "sub": "Science Fiction"
+    },
+    {
+      "text": "Technology",
+      "sub": null
+    }
+  ],
+  "podcast_guid": null,
+  "podcast_locked": null,
+  "artwork": {
+    "file": "show-1400.jpg",
+    "source_url": "https://image.simplecastcdn.com/images/d450e5d6-bc73-4805-a8e0-fe67bd645515/fd2508d0-3477-49d8-9f65-0cd8fb75c04f/3000x3000/social-icon-std.jpg"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "guid": "a3ed88f3-5abd-4db3-b778-5cfbcb93a63e",
+  "guid_is_permalink": "false",
+  "title": "Closer Encounters",
+  "itunes_title": "Closer Encounters",
+  "slug": "closer-encounters-bN56dVb_",
+  "pub_date": "Fri, 1 Mar 2024 18:00:00 +0000",
+  "author": "info@flovatar.com (Flovatar Team)",
+  "itunes_author": "Flovatar Team",
+  "season": 1,
+  "episode": 19,
+  "episode_type": "full",
+  "explicit": "no",
+  "duration": "00:24:53",
+  "keywords": "flovatar, nft, flow, dust",
+  "subtitle": "The end of the epic saga is near as our heroes are re-routed to the Egyptian pyramids and all the questions of motive are answered. Meanwhile, the situation on Flova with Big Dada grows dire and Damus must face the mess he has created.",
+  "summary": "The end of the epic saga is near as our heroes are re-routed to the Egyptian pyramids and all the questions of motive are answered. Meanwhile, the situation on Flova with Big Dada grows dire and Damus must face the mess he has created.",
+  "description_html": "<p>This podcast is created by Flovatar, a collaborative Web3 project powered by your creativity. </p><p><a href=\"https://flovatar.com\">Flovatar.com</a></p>\n",
+  "content_html": "<p>This podcast is created by Flovatar, a collaborative Web3 project powered by your creativity. </p><p><a href=\"https://flovatar.com\">Flovatar.com</a></p>\n",
+  "audio": {
+    "file": "s01e19-closer-encounters.mp3",
+    "length": 23926576,
+    "type": "audio/mpeg",
+    "source_url": "https://cdn.simplecast.com/audio/44999028-8a23-4aa3-9a6a-dedf467116b0/episodes/7020a817-f083-4fb2-a581-60368f2449c0/audio/2e666ac7-8104-461b-b521-39aa4a6779ea/default_tc.mp3"
+  },
+  "image": {
+    "file": "s01e19-closer-encounters-3000.jpg",
+    "source_url": "https://image.simplecastcdn.com/images/d450e5d6-bc73-4805-a8e0-fe67bd645515/adeade27-8e64-4092-adfe-72ede9b32643/3000x3000/closer-encounters-3000x3000.jpg"
+  },
+  "thumbnail": {
+    "file": "s01e19-closer-encounters-1280x720.jpg",
+    "width": 1280,
+    "height": 720,
+    "source_url": "https://image.simplecastcdn.com/images/d450e5d6-bc73-4805-a8e0-fe67bd645515/5b85a82b-0c54-49b9-82ad-f424ea79c11b/closer-encounters-1280x720.jpg"
+  },
+  "source_order": 1
+}

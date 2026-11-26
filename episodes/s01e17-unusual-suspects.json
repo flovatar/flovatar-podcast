@@ -1,0 +1,37 @@
+{
+  "guid": "d0d83d41-cf0e-469b-b583-ec84935cdca0",
+  "guid_is_permalink": "false",
+  "title": "Unusual Suspects",
+  "itunes_title": "Unusual Suspects",
+  "slug": "unusual-suspects-ojD4JyWd",
+  "pub_date": "Fri, 1 Dec 2023 18:00:00 +0000",
+  "author": "info@flovatar.com (Flovatar Team)",
+  "itunes_author": "Flovatar Team",
+  "season": 1,
+  "episode": 17,
+  "episode_type": "full",
+  "explicit": "yes",
+  "duration": "00:18:06",
+  "keywords": "flovatar, nft, flow, dust",
+  "subtitle": "On a sunny beach in Japan, Fasco and FL01D need to shake the sand out of their boots and find a way to meet up with the others. But their friends are still moving through history — and they might have discovered a way home.",
+  "summary": "On a sunny beach in Japan, Fasco and FL01D need to shake the sand out of their boots and find a way to meet up with the others. But their friends are still moving through history — and they might have discovered a way home.",
+  "description_html": "<p>This podcast is created by Flovatar, a collaborative Web3 project powered by your creativity. </p><p><a href=\"https://flovatar.com\">Flovatar.com</a></p>\n",
+  "content_html": "<p>This podcast is created by Flovatar, a collaborative Web3 project powered by your creativity. </p><p><a href=\"https://flovatar.com\">Flovatar.com</a></p>\n",
+  "audio": {
+    "file": "s01e17-unusual-suspects.mp3",
+    "length": 17415632,
+    "type": "audio/mpeg",
+    "source_url": "https://cdn.simplecast.com/audio/44999028-8a23-4aa3-9a6a-dedf467116b0/episodes/44109092-65a6-4096-a981-c9728afc9fa6/audio/f0e3ad2e-ccf5-4a6d-a606-9d3b9160366a/default_tc.mp3"
+  },
+  "image": {
+    "file": "s01e17-unusual-suspects-3000.jpg",
+    "source_url": "https://image.simplecastcdn.com/images/d450e5d6-bc73-4805-a8e0-fe67bd645515/8e7e11a7-80ba-4aae-b1ac-d3cbe006005a/3000x3000/fl01d-on-the-beach-3000x3000.jpg"
+  },
+  "thumbnail": {
+    "file": "s01e17-unusual-suspects-1280x720.jpg",
+    "width": 1280,
+    "height": 720,
+    "source_url": "https://image.simplecastcdn.com/images/d450e5d6-bc73-4805-a8e0-fe67bd645515/16d918a5-b900-4180-b22b-508a313ec0ca/fl01d-on-the-beach-1280x720.jpg"
+  },
+  "source_order": 3
+}

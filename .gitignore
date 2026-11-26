@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# build output and private inputs: never commit
+dist/
+dist-private/
+# episode audio lives in the bucket, never in git (scripts/fetch_media.py downloads it here)
+audio/
+*.mp3
+*.part
+# never commit fonts or design sources
+*.otf
+*.ttf
+*.woff
+*.woff2
+*.ai
+*.psd
+# local publish config (bucket, endpoint, profile): never commit
+scripts/publish.local.env
